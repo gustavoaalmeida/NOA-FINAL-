@@ -1,0 +1,127 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #f3f3f3;
+}
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px;
+    background: linear-gradient(120deg, #4b1fa3, #8c4de8);
+    color: white;
+    overflow: hidden;
+}
+
+.content {
+    max-width: 450px;
+}
+
+h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    font-weight: 600;
+}
+
+.date {
+    margin: 15px 0 25px;
+    font-size: 16px;
+    opacity: 0.9;
+}
+
+.email-form {
+    display: flex;
+    gap: 10px;
+}
+
+.email-form input {
+    padding: 12px 16px;
+    border: none;
+    border-radius: 4px;
+    width: 220px;
+}
+
+.email-form button {
+    padding: 12px 20px;
+    background: white;
+    color: #4b1fa3;
+    border: none;
+    border-radius: 4px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.person {
+    width: 350px;
+    max-width: 40%;
+    border-radius: 12px;
+}
+
+.info {
+    display: flex;
+    justify-content: space-around;
+    padding: 40px;
+    background: white;
+    text-align: center;
+}
+
+.item {
+    max-width: 150px;
+}
+
+.item .icon {
+    font-size: 32px;
+}
+
+.item p {
+    margin-top: 10px;
+    font-weight: 500;
+}
+
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 20px;
+    }
+
+    .content {
+        max-width: 100%;
+    }
+
+    h1 {
+        font-size: 34px;
+    }
+
+    .email-form {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .email-form input,
+    .email-form button {
+        width: 100%;
+    }
+
+    .person {
+        width: 70%;
+        max-width: 300px;
+        margin-top: 30px;
+    }
+
+    .info {
+        flex-direction: column;
+        gap: 25px;
+        padding: 30px 20px;
+    }
+
+    .item {
+        max-width: 100%;
+    }
+}
